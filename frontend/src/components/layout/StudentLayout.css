@@ -1,0 +1,348 @@
+:root {
+  --student-sidebar-width: 280px;
+  --student-topbar-height: 72px;
+}
+
+.student-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f8fafc; /* Light gray background */
+}
+
+/* =========================================
+   TOP HEADER
+   ========================================= */
+.student-topbar {
+  height: var(--student-topbar-height);
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+
+.student-topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.student-hamburger {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #0f172a;
+  padding: 0;
+}
+
+.student-brand {
+  font-size: 22px;
+  font-weight: 800;
+  color: #0f172a;
+  text-decoration: none;
+  letter-spacing: -0.5px;
+}
+
+.student-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.student-profile-widget {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.student-email {
+  font-size: 13px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.student-avatar {
+  border-radius: 50%;
+  object-fit: cover;
+  background: #eff6ff;
+  color: #2563eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 1px #e2e8f0;
+  flex-shrink: 0;
+}
+
+.student-logout-icon {
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: #94a3b8;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+.student-logout-icon:hover {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+/* =========================================
+   BODY & SIDEBAR
+   ========================================= */
+.student-body {
+  display: flex;
+  flex: 1;
+  min-height: calc(100vh - var(--student-topbar-height));
+}
+
+.student-sidebar {
+  width: var(--student-sidebar-width);
+  background: #ffffff; /* Clean white sidebar */
+  border-right: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 24px 0;
+  position: sticky;
+  top: var(--student-topbar-height);
+  height: calc(100vh - var(--student-topbar-height));
+  overflow-y: auto;
+}
+
+.student-nav {
+  display: flex;
+  flex-direction: column;
+}
+
+.student-nav-item {
+  display: flex;
+  align-items: center;
+  padding: 14px 24px;
+  color: #0f172a;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 15px;
+  transition: background 0.2s;
+  gap: 16px;
+}
+
+.student-nav-item:hover {
+  background: #f8fafc;
+  text-decoration: none;
+}
+
+.student-nav-icon {
+  font-size: 20px;
+  width: 24px;
+  display: flex;
+  justify-content: center;
+  color: #0f172a;
+}
+
+/* Using emojis for icons, but you can replace with SVGs */
+.student-nav-text {
+  flex: 1;
+}
+
+.student-nav-chevron {
+  font-size: 14px;
+  color: #94a3b8;
+  font-weight: bold;
+}
+
+.student-nav-divider {
+  height: 1px;
+  background: #e2e8f0;
+  margin: 16px 24px;
+}
+
+/* =========================================
+   SIDEBAR FOOTER (Profile)
+   ========================================= */
+.student-sidebar-footer {
+  padding: 24px;
+  border-top: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.student-sidebar-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  overflow: hidden;
+}
+
+.student-sidebar-user-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.student-sidebar-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f172a;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.student-sidebar-email {
+  font-size: 13px;
+  color: #64748b;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.student-sidebar-logout-icon {
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: #64748b;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.student-sidebar-logout-icon:hover {
+  color: #dc2626;
+}
+
+/* =========================================
+   MAIN CONTENT
+   ========================================= */
+.student-main {
+  flex: 1;
+  padding: 32px;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* =========================================
+   RESPONSIVENESS
+   ========================================= */
+
+@media (max-width: 1024px) {
+  .student-main {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .student-hamburger {
+    display: block;
+  }
+
+  .student-email {
+    display: none;
+  }
+
+  .student-topbar {
+    padding: 0 16px;
+  }
+
+  .student-sidebar {
+    position: fixed;
+    top: var(--student-topbar-height);
+    left: -100%;
+    bottom: 0;
+    z-index: 50;
+    transition: left 0.3s ease;
+    box-shadow: 4px 0 24px rgba(0, 0, 0, 0.1);
+  }
+
+  .student-sidebar.open {
+    left: 0;
+  }
+
+  .student-sidebar-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.5);
+    z-index: 45;
+    top: var(--student-topbar-height);
+  }
+
+  .student-main {
+    padding: 16px;
+  }
+}
+/* Profile Dropdown */
+.student-profile-widget {
+  position: relative;
+}
+
+.student-profile-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.student-profile-btn:hover {
+  background: #f1f5f9;
+}
+
+.student-profile-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 8px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  min-width: 200px;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  padding: 8px 0;
+}
+
+.student-dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  text-decoration: none;
+  color: #0f172a;
+  font-size: 14px;
+  font-weight: 500;
+  background: none;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  width: 100%;
+}
+
+.student-dropdown-item:hover {
+  background: #f8fafc;
+}
+
+.student-dropdown-item--danger {
+  color: #dc2626;
+}
+
+.student-dropdown-item--danger:hover {
+  background: #fee2e2;
+}

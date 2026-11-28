@@ -1,0 +1,235 @@
+.bl-page {
+  padding: var(--space-5) var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .bl-page {
+    padding: var(--space-6);
+  }
+}
+
+.bl-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.bl-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  text-decoration: none;
+  margin-bottom: var(--space-4);
+}
+
+.bl-back:hover {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.bl-header {
+  margin-bottom: var(--space-5);
+}
+
+.bl-title {
+  margin: 0 0 var(--space-2);
+  font-size: var(--font-size-2xl);
+  font-weight: 600;
+}
+
+.bl-subtitle {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.bl-summary {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: 1fr;
+  margin-bottom: var(--space-5);
+}
+
+@media (min-width: 640px) {
+  .bl-summary {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.bl-summary-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+}
+
+.bl-summary-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  color: var(--color-text-muted);
+  margin-bottom: 4px;
+}
+
+.bl-summary-value {
+  font-size: var(--font-size-2xl);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.bl-summary-value small {
+  font-size: var(--font-size-sm);
+  font-weight: 400;
+  color: var(--color-text-muted);
+}
+
+.bl-tree {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.bl-tree-empty {
+  padding: var(--space-7) var(--space-5);
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+/* Phase / Week / Session / Lesson rows */
+.bl-node {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.bl-node:last-child {
+  border-bottom: none;
+}
+
+.bl-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  cursor: pointer;
+  transition: background 0.1s ease;
+}
+
+.bl-row:hover {
+  background: var(--color-bg);
+}
+
+.bl-row--phase {
+  background: #f1f5f9;
+  font-weight: 600;
+}
+
+.bl-row--phase:hover {
+  background: #e2e8f0;
+}
+
+.bl-row--week {
+  padding-left: calc(var(--space-4) + 16px);
+  font-weight: 500;
+}
+
+.bl-row--session {
+  padding-left: calc(var(--space-4) + 40px);
+}
+
+.bl-row--lesson {
+  padding-left: calc(var(--space-4) + 64px);
+  font-size: 13px;
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.bl-row--lesson:hover {
+  background: var(--color-primary-soft);
+  text-decoration: none;
+  color: var(--color-text);
+}
+
+.bl-caret {
+  font-size: 10px;
+  color: var(--color-text-subtle);
+  width: 12px;
+  flex-shrink: 0;
+  transition: transform 0.15s ease;
+}
+
+.bl-caret--open {
+  transform: rotate(90deg);
+}
+
+.bl-caret--hidden {
+  visibility: hidden;
+}
+
+.bl-label {
+  flex: 1;
+  min-width: 0;
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.bl-seq {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-text-subtle);
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  flex-shrink: 0;
+  min-width: 20px;
+}
+
+.bl-meta {
+  font-size: 11px;
+  color: var(--color-text-subtle);
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.bl-lesson-status {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 999px;
+  flex-shrink: 0;
+  margin-left: var(--space-2);
+}
+
+.bl-lesson-status--not_started {
+  background: var(--color-bg);
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-border);
+}
+
+.bl-lesson-status--in_progress {
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+}
+
+.bl-lesson-status--completed {
+  background: var(--color-success-soft);
+  color: var(--color-success);
+}
+
+.bl-optional {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--color-text-subtle);
+  margin-left: 6px;
+}
+
+.bl-phase-progress {
+  width: 80px;
+  margin-left: var(--space-2);
+  flex-shrink: 0;
+}

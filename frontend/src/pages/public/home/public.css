@@ -1,0 +1,945 @@
+/* =========================================
+   GLOBAL & TYPOGRAPHY
+   ========================================= */
+.public-page {
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+  min-height: 100vh;
+}
+
+/* =========================================
+   HEADER NAVIGATION
+   ========================================= */
+.pub-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.pub-nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.pub-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.pub-brand-logo {
+  background: #0f172a;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.pub-nav-links {
+  display: none;
+  gap: 24px;
+}
+
+@media (min-width: 900px) {
+  .pub-nav-links {
+    display: flex;
+  }
+}
+
+.pub-nav-links a {
+  text-decoration: none;
+  color: #64748b;
+  font-weight: 500;
+  font-size: 14px;
+}
+.pub-nav-links a:hover {
+  color: #0f172a;
+}
+
+.pub-nav-actions {
+  display: flex;
+  gap: 12px;
+}
+
+/* Buttons */
+.pub-btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.pub-btn--primary {
+  background: #ea580c;
+  color: white;
+}
+.pub-btn--primary:hover {
+  background: #c2410c;
+}
+
+.pub-btn--ghost {
+  color: #0f172a;
+}
+.pub-btn--ghost:hover {
+  background: #f1f5f9;
+}
+
+/* =========================================
+   HERO SECTION
+   ========================================= */
+.pub-hero {
+  position: relative;
+  background: #09090b;
+  padding: 80px 24px 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.pub-hero-bg-pattern {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(#334155 1px, transparent 1px);
+  background-size: 40px 40px;
+  opacity: 0.3;
+}
+
+.pub-hero-content {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  max-width: 800px;
+  margin-bottom: 60px;
+}
+
+/* CSS Orbit Graphic */
+.pub-orbit-container {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  margin: 0 auto 40px;
+}
+
+.pub-orbit-ring {
+  position: absolute;
+  inset: 0;
+  border: 2px solid rgba(234, 88, 12, 0.3);
+  border-radius: 50%;
+}
+
+.pub-orbit-ring--1 {
+  transform: rotate(30deg);
+  animation: spin 15s linear infinite;
+}
+
+.pub-orbit-ring--2 {
+  transform: rotate(-45deg) scale(0.8);
+  border-color: rgba(59, 130, 246, 0.3);
+  animation: spin-reverse 20s linear infinite;
+}
+
+.pub-orbit-center {
+  position: absolute;
+  inset: 50px;
+  background: #ea580c;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  box-shadow: 0 0 40px rgba(234, 88, 12, 0.6);
+}
+
+.pub-orbit-node {
+  position: absolute;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 10px;
+  font-size: 20px;
+}
+.pub-orbit-node--1 {
+  top: 10px;
+  left: 20px;
+}
+.pub-orbit-node--2 {
+  bottom: 30px;
+  right: 10px;
+}
+.pub-orbit-node--3 {
+  top: 80px;
+  right: -20px;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(390deg);
+  }
+}
+@keyframes spin-reverse {
+  100% {
+    transform: rotate(-405deg) scale(0.8);
+  }
+}
+
+.pub-hero-title {
+  font-size: 48px;
+  font-weight: 800;
+  color: white;
+  line-height: 1.1;
+  margin: 0 0 24px;
+  letter-spacing: -1px;
+}
+
+@media (max-width: 768px) {
+  .pub-hero-title {
+    font-size: 32px;
+  }
+}
+
+.pub-hero-subtitle {
+  color: #94a3b8;
+  font-size: 18px;
+  margin-bottom: 32px;
+}
+.pub-hero-subtitle strong {
+  color: #fdba74;
+}
+
+.pub-hero-actions {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+.pub-btn--hero-primary {
+  background: #ea580c;
+  color: white;
+  padding: 14px 32px;
+  border-radius: 99px;
+  font-size: 16px;
+  box-shadow: 0 4px 15px rgba(234, 88, 12, 0.4);
+}
+.pub-btn--hero-primary:hover {
+  background: #c2410c;
+  transform: translateY(-2px);
+}
+
+.pub-btn--hero-ghost {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  padding: 14px 32px;
+  border-radius: 99px;
+  font-size: 16px;
+  backdrop-filter: blur(10px);
+}
+.pub-btn--hero-ghost:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Hero Stats Overlay */
+.pub-hero-stats {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: white;
+  border-radius: 20px 20px 0 0;
+  padding: 40px;
+  max-width: 900px;
+  width: 100%;
+  margin-top: auto;
+  box-shadow: 0 -20px 40px rgba(0, 0, 0, 0.1);
+}
+
+@media (min-width: 768px) {
+  .pub-hero-stats {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+.pub-stat {
+  flex: 1;
+  text-align: center;
+}
+
+.pub-stat-number {
+  font-size: 40px;
+  font-weight: 800;
+  color: #b45309;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.pub-stat-title {
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.pub-stat-desc {
+  font-size: 13px;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+/* =========================================
+   OUR COURSES (Dynamic Grid)
+   ========================================= */
+.pub-courses {
+  padding: 80px 24px;
+  background: #f8fafc;
+}
+
+.pub-courses-grid {
+  max-width: 1100px;
+  margin: 48px auto 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  .pub-courses-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .pub-courses-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.pub-course-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.pub-course-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px -10px rgba(0, 0, 0, 0.1);
+}
+
+.pub-course-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.pub-course-icon {
+  font-size: 28px;
+  background: #eff6ff;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+
+.pub-course-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.pub-course-desc {
+  font-size: 14px;
+  color: #64748b;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  flex: 1;
+}
+
+.pub-course-meta {
+  display: flex;
+  gap: 16px;
+  font-size: 13px;
+  color: #475569;
+  font-weight: 500;
+  margin-bottom: 24px;
+  padding-top: 16px;
+  border-top: 1px dashed #e2e8f0;
+}
+
+.pub-course-actions {
+  margin-top: auto;
+}
+
+/* =========================================
+   PRICING & PHASES
+   ========================================= */
+.pub-pricing {
+  max-width: 1100px;
+  margin: 80px auto;
+  padding: 0 24px;
+}
+
+.pub-section-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.pub-section-title {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1e293b;
+  margin-bottom: 16px;
+}
+
+.pub-section-divider {
+  height: 3px;
+  width: 60px;
+  background: #ea580c;
+  margin: 0 auto;
+}
+
+.pub-pricing-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
+
+@media (min-width: 900px) {
+  .pub-pricing-grid {
+    grid-template-columns: 1fr 1.2fr;
+    align-items: start;
+  }
+}
+
+/* Pricing Cards */
+.pub-pricing-plans {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.pub-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.05);
+}
+
+.pub-card--dark {
+  background: #0f172a;
+  color: white;
+  border-color: #1e293b;
+}
+
+.pub-pricing-title {
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  margin: 0 0 24px;
+  color: #0f172a;
+}
+.pub-card--dark .pub-pricing-title {
+  color: white;
+}
+
+.pub-pricing-amount {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.pub-price-old {
+  display: block;
+  color: #94a3b8;
+  text-decoration: line-through;
+  font-size: 16px;
+}
+
+.pub-price-new {
+  display: block;
+  font-size: 36px;
+  font-weight: 800;
+  color: #0f172a;
+}
+.pub-card--dark .pub-price-new {
+  color: #fdba74;
+}
+
+.pub-price-type {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.pub-feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+}
+.pub-card--dark .pub-feature-list {
+  border-color: #334155;
+}
+
+.pub-feature-list li {
+  padding: 12px 0;
+  font-size: 14px;
+  color: #334155;
+  border-bottom: 1px dashed #e2e8f0;
+}
+.pub-card--dark .pub-feature-list li {
+  color: #cbd5e1;
+  border-color: #334155;
+}
+.pub-feature-list li:last-child {
+  border-bottom: none;
+}
+
+.pub-pricing-discount {
+  font-size: 12px;
+  color: #b45309;
+  background: #fffbeb;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+.pub-btn--outline-full {
+  width: 100%;
+  border: 2px solid #ea580c;
+  color: #ea580c;
+  background: transparent;
+  border-radius: 99px;
+}
+.pub-btn--outline-full:hover {
+  background: #ea580c;
+  color: white;
+}
+
+/* Next Class Phases */
+.pub-next-class-title {
+  font-size: 32px;
+  font-weight: 800;
+  color: #b45309;
+  line-height: 1.2;
+  margin: 0 0 16px;
+}
+
+.pub-next-class-desc {
+  font-size: 16px;
+  color: #64748b;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+.pub-phase-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pub-phase-item {
+  display: flex;
+  gap: 16px;
+  padding: 20px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.pub-phase-icon {
+  font-size: 24px;
+}
+
+.pub-phase-content h4 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  color: #0f172a;
+}
+
+.pub-phase-content p {
+  margin: 0;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.pub-phase-pricing {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+  font-size: 12px;
+  color: #0f172a;
+}
+.pub-phase-pricing strong {
+  color: #ea580c;
+}
+
+/* =========================================
+   CLASS SCHEDULE
+   ========================================= */
+.pub-schedule {
+  background: white;
+  padding: 80px 24px;
+}
+
+.pub-section-subtitle {
+  color: #64748b;
+  font-size: 16px;
+  max-width: 600px;
+  margin: 16px auto 0;
+}
+
+.pub-schedule-grid {
+  max-width: 900px;
+  margin: 48px auto 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  .pub-schedule-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.pub-schedule-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.pub-schedule-badge {
+  display: inline-block;
+  background: #e2e8f0;
+  color: #475569;
+  padding: 4px 12px;
+  border-radius: 99px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.pub-schedule-badge--live {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.pub-schedule-card h4 {
+  margin: 0 0 16px;
+  font-size: 18px;
+  color: #0f172a;
+}
+
+.pub-time-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pub-time-list li {
+  display: flex;
+  gap: 12px;
+  padding: 8px 0;
+  font-size: 14px;
+  color: #334155;
+  border-bottom: 1px dashed #cbd5e1;
+}
+
+.pub-time-list li span {
+  font-weight: 700;
+  color: #0f172a;
+  min-width: 50px;
+}
+
+/* =========================================
+   5 STEP WEEK
+   ========================================= */
+.pub-5step {
+  background: #09090b;
+  color: white;
+  padding: 100px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+}
+
+@media (min-width: 900px) {
+  .pub-5step {
+    flex-direction: row;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+}
+
+.pub-5step-content {
+  max-width: 500px;
+}
+
+.pub-5step-title {
+  font-size: 36px;
+  font-weight: 800;
+  margin: 0 0 16px;
+  color: #fdba74;
+}
+
+.pub-5step-desc {
+  color: #94a3b8;
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+.pub-5step-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pub-5step-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #1e293b;
+  padding: 16px 20px;
+  border-radius: 12px;
+}
+
+.pub-5step-number {
+  font-size: 18px;
+  font-weight: 800;
+  color: #ea580c;
+  background: rgba(234, 88, 12, 0.1);
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.pub-5step-text {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.pub-5step-graphic {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pub-5step-circle {
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  border: 12px solid #ea580c;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 60px rgba(234, 88, 12, 0.2);
+}
+
+.pub-5step-circle span {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #94a3b8;
+}
+
+.pub-5step-big {
+  font-size: 36px;
+  font-weight: 900;
+  color: white;
+  letter-spacing: 0;
+  margin: 4px 0;
+}
+
+/* =========================================
+   GALLERY (CodeFighter Moments)
+   ========================================= */
+.pub-gallery {
+  padding: 80px 24px;
+  background: white;
+}
+
+.pub-gallery-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .pub-gallery-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.pub-gallery-item {
+  border-radius: 12px;
+  overflow: hidden;
+  height: 300px;
+  background: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e2e8f0;
+}
+
+.pub-gallery-item--placeholder {
+  background: #e2e8f0;
+  color: #94a3b8;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+/* =========================================
+   CONTACT US
+   ========================================= */
+.pub-contact {
+  padding: 80px 24px;
+  background: white;
+  text-align: center;
+}
+
+.pub-contact-grid {
+  max-width: 1000px;
+  margin: 48px auto 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  .pub-contact-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.pub-contact-card {
+  background: #fffaf5;
+  border: 1px solid #ffedd5;
+  border-radius: 16px;
+  padding: 40px 24px;
+  position: relative;
+  margin-top: 40px;
+}
+
+.pub-contact-icon {
+  position: absolute;
+  top: -32px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 64px;
+  height: 64px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  border: 1px solid #ffedd5;
+}
+
+.pub-contact-card h4 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 16px 0 8px;
+}
+
+.pub-contact-card p {
+  color: #64748b;
+  font-size: 15px;
+  margin: 0;
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+.pub-footer {
+  background: #111827;
+  color: #9ca3af;
+  padding: 32px 24px;
+}
+
+.pub-footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .pub-footer-inner {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+.pub-footer-brand {
+  font-size: 20px;
+  font-weight: 800;
+  color: white;
+  letter-spacing: -0.5px;
+}
+
+.pub-footer-links {
+  display: flex;
+  gap: 24px;
+  font-size: 14px;
+}
+
+.pub-footer-links a {
+  color: #9ca3af;
+  text-decoration: none;
+}
+
+.pub-footer-links a:hover {
+  color: white;
+}
+
+.pub-footer-socials {
+  display: flex;
+  gap: 16px;
+  font-size: 18px;
+  color: #9ca3af;
+  cursor: pointer;
+}

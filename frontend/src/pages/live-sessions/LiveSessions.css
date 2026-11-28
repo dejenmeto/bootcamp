@@ -1,0 +1,553 @@
+/* ============ Shared ============ */
+
+.ls-alert {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--space-4);
+  font-size: var(--font-size-sm);
+}
+
+.ls-alert--error {
+  background: var(--color-danger-soft);
+  color: var(--color-danger);
+  border: 1px solid rgba(185, 28, 28, 0.15);
+}
+
+.ls-alert--success {
+  background: var(--color-success-soft);
+  color: var(--color-success);
+  border: 1px solid rgba(21, 128, 61, 0.15);
+}
+
+.ls-empty {
+  padding: var(--space-6) var(--space-4);
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+/* ============ Batch tab list ============ */
+
+.ls-tab {
+  /* rendered inside batch detail panel */
+}
+
+.ls-tab-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-4);
+}
+
+.ls-tab-title {
+  margin: 0;
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+}
+
+.ls-session-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.ls-session-card {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  background: var(--color-surface);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+@media (min-width: 640px) {
+  .ls-session-card {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.ls-session-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.ls-session-title {
+  font-weight: 600;
+  font-size: var(--font-size-base);
+  color: var(--color-text);
+  margin: 0 0 4px;
+}
+
+.ls-session-time {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+.ls-session-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: var(--space-2);
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.ls-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.ls-badge--scheduled {
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+}
+
+.ls-badge--live {
+  background: #fef3c7;
+  color: #92400e;
+  animation: ls-pulse 1.5s ease-in-out infinite;
+}
+
+.ls-badge--completed {
+  background: var(--color-success-soft);
+  color: var(--color-success);
+}
+
+.ls-badge--cancelled {
+  background: var(--color-danger-soft);
+  color: var(--color-danger);
+}
+
+@keyframes ls-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.ls-session-actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.ls-btn {
+  font-size: 12px;
+  padding: 6px 12px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-text);
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.ls-btn:hover {
+  background: var(--color-bg);
+}
+
+.ls-btn--primary {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: white;
+}
+
+.ls-btn--primary:hover {
+  background: var(--color-primary-hover);
+}
+
+.ls-btn--danger {
+  color: var(--color-danger);
+  border-color: rgba(185, 28, 28, 0.3);
+}
+
+.ls-btn--danger:hover {
+  background: var(--color-danger-soft);
+}
+
+/* ============ Modal form ============ */
+
+.ls-modal-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: var(--space-3);
+}
+
+.ls-modal-row {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 560px) {
+  .ls-modal-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ============ Attendance panel ============ */
+
+.ls-attendance-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ls-attendance-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+  flex-wrap: wrap;
+}
+
+.ls-attendance-row:last-child {
+  border-bottom: none;
+}
+
+.ls-attendance-name {
+  flex: 1;
+  min-width: 160px;
+}
+
+.ls-attendance-email {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  margin-top: 2px;
+}
+
+.ls-attendance-select {
+  padding: 4px 8px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-family: inherit;
+}
+
+.ls-attendance-remarks {
+  flex: 1;
+  min-width: 140px;
+  padding: 4px 8px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-family: inherit;
+}
+
+/* ============ Student page (upcoming sessions) ============ */
+
+.ls-page {
+  padding: var(--space-5) var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .ls-page {
+    padding: var(--space-6);
+  }
+}
+
+.ls-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.ls-page-title {
+  margin: 0 0 var(--space-2);
+  font-size: var(--font-size-2xl);
+  font-weight: 600;
+}
+
+.ls-page-subtitle {
+  margin: 0 0 var(--space-5);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.ls-upcoming-group {
+  margin-bottom: var(--space-5);
+}
+
+.ls-upcoming-group-title {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  color: var(--color-text-muted);
+  margin: 0 0 var(--space-2);
+  padding-left: var(--space-2);
+}
+
+.ls-upcoming-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.ls-upcoming-card {
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  align-items: flex-start;
+}
+
+.ls-upcoming-date {
+  flex-shrink: 0;
+  width: 56px;
+  text-align: center;
+  padding: var(--space-2);
+  background: var(--color-primary-soft);
+  border-radius: var(--radius-sm);
+}
+
+.ls-upcoming-date-month {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.ls-upcoming-date-day {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-primary);
+  line-height: 1;
+}
+
+.ls-upcoming-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.ls-upcoming-title {
+  font-weight: 600;
+  font-size: var(--font-size-base);
+  margin: 0 0 4px;
+}
+
+.ls-upcoming-meta {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.ls-upcoming-actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: var(--space-3);
+}
+
+.ls-join-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: var(--color-primary);
+  color: white;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.ls-join-btn:hover {
+  background: var(--color-primary-hover);
+  color: white;
+  text-decoration: none;
+}
+
+.ls-join-btn--muted {
+  background: var(--color-surface);
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-border-strong);
+  cursor: not-allowed;
+}
+
+.ls-join-btn--muted:hover {
+  background: var(--color-surface);
+  color: var(--color-text-muted);
+}
+/* another */
+/* Page Layout */
+.ls-page {
+  padding: var(--space-5) var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .ls-page {
+    padding: var(--space-6);
+  }
+}
+
+.ls-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.ls-page-title {
+  margin: 0 0 var(--space-2);
+  font-size: var(--font-size-2xl);
+  font-weight: 600;
+}
+
+.ls-page-subtitle {
+  margin: 0 0 var(--space-5);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+/* Alerts & Empty States */
+.ls-alert {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--space-4);
+  font-size: var(--font-size-sm);
+}
+.ls-alert--error {
+  background: var(--color-danger-soft);
+  color: var(--color-danger);
+  border: 1px solid rgba(185, 28, 28, 0.15);
+}
+.ls-empty {
+  padding: var(--space-7) var(--space-5);
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  background: var(--color-surface);
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-md);
+}
+
+/* Upcoming Groups */
+.ls-upcoming-group {
+  margin-bottom: var(--space-5);
+}
+
+.ls-upcoming-group-title {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  color: var(--color-text-muted);
+  margin: 0 0 var(--space-2);
+  padding-left: var(--space-2);
+}
+
+.ls-upcoming-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+/* Session Cards */
+.ls-upcoming-card {
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  align-items: flex-start;
+}
+
+/* The Date Box on the left */
+.ls-upcoming-date {
+  flex-shrink: 0;
+  width: 56px;
+  text-align: center;
+  padding: var(--space-2);
+  background: var(--color-primary-soft);
+  border-radius: var(--radius-sm);
+}
+
+.ls-upcoming-date-month {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.ls-upcoming-date-day {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-primary);
+  line-height: 1;
+}
+
+/* The content on the right */
+.ls-upcoming-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.ls-upcoming-title {
+  font-weight: 600;
+  font-size: var(--font-size-base);
+  margin: 0 0 4px;
+}
+
+.ls-upcoming-meta {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.ls-upcoming-actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: var(--space-3);
+}
+
+.ls-join-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: var(--color-primary);
+  color: white;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.ls-join-btn:hover {
+  background: var(--color-primary-hover);
+  color: white;
+  text-decoration: none;
+}
+
+.ls-join-btn--muted {
+  background: var(--color-surface);
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-border-strong);
+  cursor: not-allowed;
+}
+
+.ls-join-btn--muted:hover {
+  background: var(--color-surface);
+  color: var(--color-text-muted);
+}
