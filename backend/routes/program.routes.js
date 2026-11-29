@@ -41,6 +41,7 @@ categoryRouter.delete(
 
 // ============ programs ============
 const programRouter = Router();
+programRouter.get("/public", programController.getPublicPrograms);
 programRouter.use(authenticate);
 
 programRouter.get(
@@ -48,9 +49,10 @@ programRouter.get(
   validate(listProgramsQuerySchema, "query"),
   programController.list,
 );
+
 programRouter.use(authenticate);
 // Public route - no auth required
-programRouter.get("/public", programController.getPublicPrograms);
+
 programRouter.get("/:id", programController.getById);
 programRouter.post(
   "/",
