@@ -65,26 +65,29 @@ export default function Home() {
           <div className="pub-orbit-container">
             <div className="pub-orbit-ring pub-orbit-ring--1" />
             <div className="pub-orbit-ring pub-orbit-ring--2" />
-            <div className="pub-orbit-center">⚔️</div>
+            {/* <div className="pub-orbit-center">⚔️</div> */}
+            <div className="pub-orbit-center"></div>
             <div className="pub-orbit-node pub-orbit-node--1">⚛️</div>
             <div className="pub-orbit-node pub-orbit-node--2">⚙️</div>
-            <div className="pub-orbit-node pub-orbit-node--3">💻</div>
+            {/* <div className="pub-orbit-node pub-orbit-node--3">💻</div> */}
+            <div className="pub-orbit-node pub-orbit-node--3"></div>
           </div>
 
           <h1 className="pub-hero-title">
-            AI Powered Fullstack
+            Fullstack Web
             <br />
             Application
             <br />
             Development Class!
           </h1>
           <p className="pub-hero-subtitle">
-            Class will start on <strong>May 22nd, 2026</strong>
+            Class will start on <strong>May 22nd, 2027</strong>
           </p>
 
           <div className="pub-hero-actions">
             <Link to="/register" className="pub-btn pub-btn--hero-primary">
-              🛒 Enroll Now
+              {/* 🛒 Enroll Now */}
+              Enroll Now
             </Link>
             <Link to="/login" className="pub-btn pub-btn--hero-ghost">
               Sign In
@@ -98,7 +101,7 @@ export default function Home() {
             <div className="pub-stat-number">22</div>
             <div className="pub-stat-title">May 22: Class starts</div>
             <p className="pub-stat-desc">
-              The May 2026 batch class will start on May 22 at 10:00pm EST. We
+              The May 2027 batch class will start on May 22 at 10:00pm EST. We
               will start our class with the first day orientation session.
             </p>
           </div>
@@ -258,7 +261,7 @@ export default function Home() {
           {/* Right Column: Next Class Phases */}
           <div className="pub-next-class">
             <h2 className="pub-next-class-title">
-              Next class will start on May 22nd, 2026
+              Next class will start on May 22nd, 2027
             </h2>
             <p className="pub-next-class-desc">
               Learn to build a AI Powered Application from the ground up,
@@ -465,17 +468,17 @@ export default function Home() {
           <div className="pub-contact-card">
             <div className="pub-contact-icon">✉️</div>
             <h4>Support</h4>
-            <p>support@codefighter.com</p>
+            <p>dejenmeto@gmail.com</p>
           </div>
           <div className="pub-contact-card">
             <div className="pub-contact-icon">📞</div>
             <h4>Phone</h4>
-            <p>(202) 386 2702</p>
+            <p>(+251) 990749862</p>
           </div>
           <div className="pub-contact-card">
             <div className="pub-contact-icon">🏢</div>
             <h4>Head Quarter</h4>
-            <p>Maryland USA</p>
+            <p>Addis Ababa Ethiopia</p>
           </div>
         </div>
       </section>

@@ -36,14 +36,15 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 24px;
-  font-weight: 800;
+  font-size: 20px;
+  font-weight: 400;
   letter-spacing: -1px;
 }
 
 .pub-brand-logo {
-  background: #0f172a;
-  color: white;
+  /* background: #0f172a; */
+  /* color: white; */
+  color: rgba(0, 0, 0, 0.637);
   padding: 4px 10px;
   border-radius: 6px;
 }
