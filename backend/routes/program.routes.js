@@ -48,6 +48,7 @@ programRouter.get(
   validate(listProgramsQuerySchema, "query"),
   programController.list,
 );
+programRouter.use(authenticate);
 // Public route - no auth required
 programRouter.get("/public", programController.getPublicPrograms);
 programRouter.get("/:id", programController.getById);
